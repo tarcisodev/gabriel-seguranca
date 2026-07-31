@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# fonte (já em app/fonts)
+metal_lord.zip
+/public/fonts/

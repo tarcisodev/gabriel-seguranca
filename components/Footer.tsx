@@ -23,6 +23,17 @@ export function Footer() {
             <p className="mt-1 text-sm text-zinc-500">
               © {year} {SITE_NAME}. Todos os direitos reservados.
             </p>
+            <p className="mt-1 text-sm text-zinc-500">
+              Desenvolvido por{" "}
+              <a
+                href="https://tarciso.dev"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-zinc-400 underline-offset-2 transition-colors hover:text-zinc-200 hover:underline"
+              >
+                tarciso.dev
+              </a>
+            </p>
           </div>
         </div>
         <WhatsAppButton label="WhatsApp" size="md" className="shrink-0" />
